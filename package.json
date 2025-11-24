@@ -1,5 +1,5 @@
 {
-  "name": "mongodb-backup-node",
+  "name": "mongodb-backup",
   "version": "1.0.0",
   "main": "./dist/index.js",
   "scripts": {
@@ -13,12 +13,12 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "https://github.com/pintusingh28/mongodb-backup-node.git"
+    "url": "https://github.com/pintusingh28/mongodb-backup-nodejs.git"
   },
   "bugs": {
-    "url": "https://github.com/pintusingh28/mongodb-backup-node/issues"
+    "url": "https://github.com/pintusingh28/mongodb-backup-nodejs/issues"
   },
-  "homepage": "https://github.com/pintusingh28/mongodb-backup-node",
+  "homepage": "https://github.com/pintusingh28/mongodb-backup-nodejs",
   "directories": {
     "lib": "./src"
   },
