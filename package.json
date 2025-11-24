@@ -1,0 +1,51 @@
+{
+  "name": "mongodb-backup-node",
+  "version": "1.0.0",
+  "main": "./dist/index.js",
+  "scripts": {
+    "lint": "eslint .",
+    "build": "tsc -b",
+    "dev": "tsx watch --env-file=.env.local ./src/index.ts",
+    "start": "tsx --env-file=.env ./dist/index.js"
+  },
+  "keywords": [],
+  "author": "Pintu Singh <singhpintu.8089@gmail.com>",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pintusingh28/mongodb-backup-node.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pintusingh28/mongodb-backup-node/issues"
+  },
+  "homepage": "https://github.com/pintusingh28/mongodb-backup-node",
+  "directories": {
+    "lib": "./src"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "body-parser": "^1.20.3",
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "mongodb": "^7.0.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@eslint/js": "^9.37.0",
+    "@types/body-parser": "^1.19.6",
+    "@types/compression": "^1.8.1",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.18.8",
+    "eslint": "^9.37.0",
+    "globals": "^15.15.0",
+    "prettier": "^3.6.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.45.0"
+  },
+  "files": [
+    "src/**/*.ts"
+  ]
+}

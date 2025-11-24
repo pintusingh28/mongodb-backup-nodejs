@@ -1,0 +1,26 @@
+{
+  "display": "Node 22",
+  "_version": "22.0.0",
+  "compilerOptions": {
+    "lib": ["es2022"],
+    "module": "NodeNext",
+    "target": "ESNext",
+    "strict": true,
+    "declaration": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "moduleResolution": "NodeNext",
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "sourceMap": true,
+    "typeRoots": ["./node_modules/@types/"]
+  },
+  "buildOptions": {
+    "incremental": true,
+    "traceResolution": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}
